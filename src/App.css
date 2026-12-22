@@ -1,0 +1,88 @@
+.app h1 {
+  color: #04284e;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.app > p {
+  color: #4685c4;
+  font-size: 16px;
+  margin-top: 0;
+}
+
+.summary-card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h2 {
+  font-size: 18px;
+  color: #486581;
+}
+
+.summary-card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #243b53;
+}
+
+.expense-form {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.expense-form h2 {
+  color: #486581;
+  font-size: 18px;
+}
+
+.expense-form input,
+.expense-form select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: 1px solid #d9e2ec;
+  border-radius: 6px;
+}
+
+.expense-form button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #243b53;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.expense-form button:hover {
+  background-color: #334e68;
+}
+
+.recent-expenses {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.recent-expenses h2 {
+  color: #486581;
+  font-size: 18px;
+}
+
+.recent-expenses p {
+  color: #829ab1;
+  text-align: center;
+  padding: 15px;
+}
